@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Palette taken from the AgriConnect logo: forest green, leaf green, wheat gold. Values are RGB channels. */
+:root {
+  --c-bg: 250 251 246; --c-surface: 255 255 255; --c-fg: 16 38 24; --c-muted: 82 99 86; --c-line: 217 228 208;
+  --c-brand: 15 61 30; --c-onbrand: 255 255 255; --c-leaf: 95 154 28; --c-gold: 201 154 43;
+}
+.dark {
+  --c-bg: 10 21 14; --c-surface: 18 34 22; --c-fg: 232 240 228; --c-muted: 152 172 152; --c-line: 38 60 42;
+  --c-brand: 140 196 52; --c-onbrand: 10 30 14; --c-leaf: 140 196 52; --c-gold: 224 178 70;
+  color-scheme: dark;
+}
+@layer base {
+  html { scroll-padding-top: 5rem; }
+  body { @apply bg-bg font-sans text-fg antialiased; font-size: 1.0625rem; line-height: 1.65; }
+  h1, h2, h3 { @apply font-display text-fg; line-height: 1.15; letter-spacing: -0.01em; }
+  :focus-visible { outline: 3px solid rgb(var(--c-gold)); outline-offset: 2px; }
+}
+@layer components {
+  .btn { @apply inline-flex items-center justify-center rounded-full px-6 py-3 font-display font-semibold transition-colors; }
+  .btn-primary { @apply bg-brand text-onbrand hover:opacity-90; }
+  .btn-gold { @apply bg-gold text-forest hover:opacity-90; }
+  .btn-outline { @apply border-2 border-current; }
+  .field { @apply w-full rounded-xl border border-line bg-surface px-4 py-3 text-fg; }
+  .wrap { @apply mx-auto w-full max-w-6xl px-5; }
+}
+
+@keyframes heroReveal {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes heroGlow {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: .14; }
+  50% { transform: translate3d(18px, -10px, 0) scale(1.12); opacity: .22; }
+}
+@keyframes ticker {
+  to { transform: translateX(-50%); }
+}
+@keyframes landDrift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-16px); }
+}
+@keyframes regionEdge {
+  from { stroke-dashoffset: 260; opacity: .15; }
+  to { stroke-dashoffset: 0; opacity: 1; }
+}
+@keyframes regionNode {
+  0% { opacity: 0; transform: scale(.55); transform-origin: center; }
+  70% { opacity: 1; transform: scale(1.12); transform-origin: center; }
+  100% { opacity: 1; transform: scale(1); transform-origin: center; }
+}
+
+.hero-reveal { opacity: 0; animation: heroReveal .75s cubic-bezier(.22, 1, .36, 1) forwards; }
+.hero-reveal-one { animation-delay: .05s; }
+.hero-reveal-two { animation-delay: .18s; }
+.hero-reveal-three { animation-delay: .32s; }
+.hero-reveal-four { animation-delay: .46s; }
+.hero-glow { position: absolute; width: 22rem; height: 22rem; border-radius: 9999px; background: rgb(var(--c-gold)); filter: blur(70px); pointer-events: none; animation: heroGlow 8s ease-in-out infinite; }
+.hero-glow-one { right: -10rem; top: -8rem; }
+.hero-glow-two { left: -12rem; bottom: 3rem; animation-delay: -4s; }
+.hero-land { transform-origin: center bottom; animation: landDrift 9s ease-in-out infinite; }
+.hero-land-two { animation-delay: -3s; }
+.hero-land-three { animation-delay: -6s; }
+.hero-ticker-track { display: flex; width: max-content; animation: ticker 24s linear infinite; will-change: transform; }
+.hero-ticker:hover .hero-ticker-track { animation-play-state: paused; }
+.region-edge { stroke-dasharray: 260; stroke-dashoffset: 260; animation: regionEdge 1.2s ease-out forwards; }
+.region-node { opacity: 0; animation: regionNode .65s ease-out forwards; transform-box: fill-box; transform-origin: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+  .hero-reveal, .hero-glow, .hero-land, .hero-ticker-track, .region-edge, .region-node { animation: none !important; }
+  .hero-reveal, .region-node { opacity: 1; }
+  .region-edge { stroke-dashoffset: 0; }
+}
