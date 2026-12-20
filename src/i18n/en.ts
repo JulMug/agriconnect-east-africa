@@ -17,22 +17,23 @@ export const en = {
     title: "Connecting Farmers to Markets. Connecting Markets to Farmers.",
     text: "We are building a smarter agricultural ecosystem that connects farmers, buyers, and agricultural service providers through technology, market information, and trusted connections.",
     cta1: "Join Our Network", cta2: "Discover Our Mission",
+    dashboard: { title: "Network overview", live: "Live", farmers: "Farmers", markets: "Markets", countries: "Countries", verified: "Verified network", verifiedText: "Trusted market connections", regional: "Regional reach", regionalText: "East & Central Africa" },
   },
-  challenge: { title: "The challenge", intro: "Production and market demand exist side by side, but they rarely meet.", items: [
+  challenge: { eyebrow: "The challenge", title: "The challenge", intro: "Production and market demand exist side by side, but they rarely meet.", items: [
     ["Disconnected markets", "Farmers and buyers rarely find each other reliably."],
     ["Limited information", "Market and price information is scarce, or arrives too late."],
     ["Weak bargaining position", "Fair prices are hard to negotiate without information."],
     ["Logistics gaps", "Transport is hard to find and to organise."],
   ] },
-  solutions: { title: "Our solution", intro: "AgriConnect combines digital technology, market information and human-centred coordination.", items: [
+  solutions: { eyebrow: "One connected ecosystem", title: "Our solution", intro: "AgriConnect combines digital technology, market information and human-centred coordination.", items: [
     { icon: "🤝", title: "Farmer-to-Buyer Connections", text: "We help farmers reach verified buyers, and help buyers reach reliable producers.", more: "Farmers describe what they grow and when it will be ready. Buyers describe what they need. AgriConnect's team introduces the right parties to each other and supports the follow-up." },
     { icon: "📊", title: "Agricultural Market Information", text: "Market and price information shared in simple, usable formats.", more: "Information is shared in formats people can use, such as short messages and plain summaries, so farmers can negotiate with better knowledge of the market." },
     { icon: "🌽", title: "Product Discovery and Supply Visibility", text: "Farmers share what is available; buyers discover products and producers.", more: "A clearer picture of what is available, where and when, helps buyers plan and helps farmers be found." },
     { icon: "🚚", title: "Transportation and Logistics Coordination", text: "Linking transporters with loads and routes to ease delivery.", more: "Transporters and cooperatives are connected so that produce can move from the field to the market with less friction." },
     { icon: "🌍", title: "Cross-Border Agricultural Opportunities", text: "Supporting agricultural trade between DR Congo, Rwanda, Uganda, Tanzania and Kenya.", more: "We aim to help stakeholders discover opportunities across borders and understand what trade across them involves." },
     { icon: "📱", title: "Digital and Offline Market Access", text: "Web and mobile, plus SMS and field-based coordination for people with limited internet.", more: "Not everyone is online. SMS, basic mobile phones and field coordinators with cooperatives allow people with limited connectivity to take part." },
-  ], status: "Status: AgriConnect is at an early stage. USSD, automated matching, payment processing and real-time market integrations are planned and are not yet operational.", learn: "Our solutions" },
-  how: { title: "How it works", steps: [
+  ], statusLabel: "Current status", status: "Status: AgriConnect is at an early stage. USSD, automated matching, payment processing and real-time market integrations are planned and are not yet operational.", learn: "Our solutions" },
+  how: { eyebrow: "From field to market", title: "How it works", steps: [
     ["Share", "Farmers share available agricultural products."],
     ["Discover", "Buyers discover products and producers."],
     ["Connect", "AgriConnect facilitates connections."],
@@ -41,8 +42,8 @@ export const en = {
     diagramText: "AgriConnect sits in the middle: it gathers supply and demand, shares market information and connects the parties, who then agree and organise logistics themselves.", diagramAlt: "Diagram: farmers, cooperatives, buyers and transporters all connected through AgriConnect." },
   who: { title: "Who we serve", items: ["Farmers", "Agricultural cooperatives", "Traders and wholesalers", "Food processors", "Transport and logistics providers", "Development partners and investors"] },
   region: { title: "Regional vision", text: "Our ambition covers five countries. The diagram is schematic, not a geographic map.", countries: { cd: "DR Congo", rw: "Rwanda", ug: "Uganda", tz: "Tanzania", ke: "Kenya" }, alt: "Schematic network of the five target countries." },
-  ambition: { title: "Impact and ambition", badge: "Target", number: "20,000", label: "farmers within the first two years", note: "This is a development target, not an achievement. No results have been reached yet." },
-  cta: { title: "Be Part of the Agricultural Transformation.", text: "Whether you grow, buy, transport or support, there is a place for you in the network." },
+  ambition: { eyebrow: "Our ambition", title: "Impact and ambition", badge: "Target", number: "20,000", label: "farmers within the first two years", note: "This is a development target, not an achievement. No results have been reached yet." },
+  cta: { eyebrow: "Build the future with us", title: "Be Part of the Agricultural Transformation.", text: "Whether you grow, buy, transport or support, there is a place for you in the network." },
   about: { title: "About Us", intro: "Connecting agricultural production with real market demand.", blocks: [
     ["Who we are", "AgriConnect East Africa is a technology-driven agribusiness initiative that connects farmers to markets, and markets to farmers, across East and Central Africa."],
     ["Why we exist", "Many smallholder farmers struggle to find reliable buyers, market information and transport, while buyers struggle to find producers. This gap separates production from real market demand."],

@@ -18,22 +18,23 @@ export const fr: Dict = {
     title: "Connecter les agriculteurs aux marchés. Connecter les marchés aux agriculteurs.",
     text: "Nous construisons un écosystème agricole plus intelligent qui relie agriculteurs, acheteurs et prestataires de services agricoles grâce à la technologie, à l'information de marché et à des relations de confiance.",
     cta1: "Rejoindre le réseau", cta2: "Découvrir notre mission",
+    dashboard: { title: "Vue du réseau", live: "Actif", farmers: "Agriculteurs", markets: "Marchés", countries: "Pays", verified: "Réseau vérifié", verifiedText: "Relations de marché fiables", regional: "Portée régionale", regionalText: "Afrique de l'Est et centrale" },
   },
-  challenge: { title: "Le défi", intro: "La production et la demande du marché existent côte à côte, mais se rencontrent rarement.", items: [
+  challenge: { eyebrow: "Le défi", title: "Le défi", intro: "La production et la demande du marché existent côte à côte, mais se rencontrent rarement.", items: [
     ["Des marchés déconnectés", "Agriculteurs et acheteurs se trouvent rarement de façon fiable."],
     ["Une information limitée", "L'information sur les marchés et les prix est rare, ou arrive trop tard."],
     ["Un rapport de force fragile", "Négocier un prix équitable est difficile sans information."],
     ["Des lacunes logistiques", "Le transport est difficile à trouver et à organiser."],
   ] },
-  solutions: { title: "Notre solution", intro: "AgriConnect associe technologie numérique, information de marché et coordination humaine.", items: [
+  solutions: { eyebrow: "Un écosystème connecté", title: "Notre solution", intro: "AgriConnect associe technologie numérique, information de marché et coordination humaine.", items: [
     { icon: "🤝", title: "Mise en relation agriculteurs-acheteurs", text: "Nous aidons les agriculteurs à joindre des acheteurs vérifiés, et les acheteurs à trouver des producteurs fiables.", more: "Les agriculteurs décrivent ce qu'ils cultivent et quand ce sera prêt. Les acheteurs décrivent leurs besoins. L'équipe d'AgriConnect met en relation les bonnes parties et accompagne la suite." },
     { icon: "📊", title: "Information sur les marchés agricoles", text: "Informations de marché et de prix partagées sous des formats simples et utilisables.", more: "L'information est partagée sous des formats utilisables, comme de courts messages et des synthèses simples, pour que les agriculteurs négocient en connaissant mieux le marché." },
     { icon: "🌽", title: "Découverte des produits et visibilité de l'offre", text: "Les agriculteurs indiquent ce qui est disponible ; les acheteurs découvrent produits et producteurs.", more: "Une meilleure vision de ce qui est disponible, où et quand, aide les acheteurs à planifier et les agriculteurs à être trouvés." },
     { icon: "🚚", title: "Coordination du transport et de la logistique", text: "Mise en relation des transporteurs avec les chargements et les itinéraires.", more: "Transporteurs et coopératives sont reliés pour que les produits circulent du champ au marché avec moins de frictions." },
     { icon: "🌍", title: "Opportunités agricoles transfrontalières", text: "Soutien au commerce agricole entre la RD Congo, le Rwanda, l'Ouganda, la Tanzanie et le Kenya.", more: "Nous visons à aider les acteurs à découvrir les opportunités de part et d'autre des frontières et à comprendre ce que ce commerce implique." },
     { icon: "📱", title: "Accès numérique et hors ligne aux marchés", text: "Web et mobile, plus SMS et coordination de terrain pour les personnes ayant peu d'accès à Internet.", more: "Tout le monde n'est pas en ligne. Les SMS, les téléphones simples et des relais de terrain auprès des coopératives permettent aux personnes peu connectées de participer." },
-  ], status: "Statut : AgriConnect en est à ses débuts. Le USSD, la mise en relation automatisée, le paiement et les intégrations de marché en temps réel sont prévus et ne sont pas encore opérationnels.", learn: "Nos solutions" },
-  how: { title: "Comment ça marche", steps: [
+  ], statusLabel: "Statut actuel", status: "AgriConnect en est à ses débuts. Le USSD, la mise en relation automatisée, le paiement et les intégrations de marché en temps réel sont prévus et ne sont pas encore opérationnels.", learn: "Nos solutions" },
+  how: { eyebrow: "Du champ au marché", title: "Comment ça marche", steps: [
     ["Partager", "Les agriculteurs indiquent leurs produits agricoles disponibles."],
     ["Découvrir", "Les acheteurs découvrent produits et producteurs."],
     ["Relier", "AgriConnect facilite les mises en relation."],
@@ -42,8 +43,8 @@ export const fr: Dict = {
     diagramText: "AgriConnect est au centre : il rassemble l'offre et la demande, partage l'information de marché et relie les parties, qui s'accordent ensuite et organisent elles-mêmes la logistique.", diagramAlt: "Schéma : agriculteurs, coopératives, acheteurs et transporteurs tous reliés par AgriConnect." },
   who: { title: "Qui nous servons", items: ["Agriculteurs", "Coopératives agricoles", "Commerçants et grossistes", "Transformateurs agroalimentaires", "Transporteurs et prestataires logistiques", "Partenaires au développement et investisseurs"] },
   region: { title: "Vision régionale", text: "Notre ambition couvre cinq pays. Le schéma n'est pas une carte géographique.", countries: { cd: "RD Congo", rw: "Rwanda", ug: "Ouganda", tz: "Tanzanie", ke: "Kenya" }, alt: "Réseau schématique des cinq pays visés." },
-  ambition: { title: "Impact et ambition", badge: "Objectif", number: "20 000", label: "agriculteurs durant les deux premières années", note: "Il s'agit d'un objectif de développement, pas d'un résultat atteint. Aucun résultat n'a été atteint à ce jour." },
-  cta: { title: "Participez à la transformation agricole.", text: "Que vous cultiviez, achetiez, transportiez ou souteniez, il y a une place pour vous dans le réseau." },
+  ambition: { eyebrow: "Notre ambition", title: "Impact et ambition", badge: "Objectif", number: "20 000", label: "agriculteurs durant les deux premières années", note: "Il s'agit d'un objectif de développement, pas d'un résultat atteint. Aucun résultat n'a été atteint à ce jour." },
+  cta: { eyebrow: "Construisons l'avenir ensemble", title: "Participez à la transformation agricole.", text: "Que vous cultiviez, achetiez, transportiez ou souteniez, il y a une place pour vous dans le réseau." },
   about: { title: "À propos", intro: "Relier la production agricole à la demande réelle des marchés.", blocks: [
     ["Qui sommes-nous", "AgriConnect East Africa est une initiative agribusiness portée par la technologie, qui connecte les agriculteurs aux marchés et les marchés aux agriculteurs en Afrique de l'Est et centrale."],
     ["Pourquoi nous existons", "Beaucoup de petits producteurs peinent à trouver des acheteurs fiables, de l'information de marché et du transport, tandis que les acheteurs peinent à trouver des producteurs. Cet écart sépare la production de la demande réelle."],
